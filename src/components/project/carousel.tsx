@@ -8,7 +8,6 @@ import { Image } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
 import {
   Empty,
-  EmptyContent,
   EmptyDescription,
   EmptyHeader,
   EmptyMedia,
