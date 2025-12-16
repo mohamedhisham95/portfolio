@@ -8,7 +8,7 @@ import udemy from '@/assets/images/education/udemy.png';
 
 // Company
 import software_cubes from '@/assets/images/company/software-cubes.png';
-import clover_design_group from '@/assets/images/company/clover-design-group.jpg';
+// import clover_design_group from '@/assets/images/company/clover-design-group.jpg';
 import ampcome from '@/assets/images/company/ampcome.png';
 
 // Project
@@ -57,7 +57,7 @@ export {
   college,
   udemy,
   software_cubes,
-  clover_design_group,
+  // clover_design_group,
   ampcome,
   sony_desktop,
   sony_desktop_2,

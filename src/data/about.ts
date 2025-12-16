@@ -15,7 +15,7 @@ const about = {
   role: 'Software Developer',
   resume: resume,
   social: social,
-  description: `Software Developer with 4+ years of experience building scalable web applications. Skilled in React, Next.js, TypeScript, Redux, and Tailwind CSS. Delivered end-to-end features for stock analytics and AI-powered platforms with a focus on performance, API integration, and responsive design. Actively exploring full-stack development using Python and SQL. B.Tech in IT from SRM University, Chennai.`,
+  description: `Software Developer with 4+ years of experience building scalable and responsive web applications across domains such as crypto analytics, insurance, stock analytics, and AI-driven platforms. Skilled in React, Next.js, and TypeScript, with strong expertise in integrating and optimizing RESTful and AI-powered APIs. Passionate about writing clean, maintainable code and collaborating with global teams to deliver high-quality, user-focused solutions.`,
 };
 
 const contact = {

@@ -37,6 +37,18 @@ import {
 const project = [
   {
     id: '1',
+    name: 'IOGA - Indian Ocean General Assurance',
+    description: `An internal admin platform built for Indian Ocean General Assurance (Mauritius) to manage quotations, policies and CRM workflows across motor and non-motor insurance operations.`,
+    associated: 'Ampcome',
+    projectDomain: 'React',
+    projectDomainKey: 'react',
+    sourceCode: null,
+    livePreview: null,
+    stack: ['React', 'TypeScript', 'Refine', 'AntD', 'GraphQL', 'Hasura DB'],
+    screenshots: [],
+  },
+  {
+    id: '2',
     name: 'Agent XYZ',
     description: `Agent XYZ is a crypto analytics web app featuring an AI-driven trading terminal with real-time dashboards and research tools to track tokens, analyze trends, and act with AI-powered assistants and signals.`,
     associated: 'Ampcome',
@@ -61,7 +73,7 @@ const project = [
     ],
   },
   {
-    id: '2',
+    id: '3',
     name: 'Sony Cloud Analytics',
     description:
       'A cloud-based platform enabling users to activate GitLab/GitHub, request AWS/Azure services, manage OKTA roles, and automate workspaces, with integrated training and Cloud Eye features.',
@@ -74,7 +86,7 @@ const project = [
     screenshots: [sony_desktop, sony_desktop_2, sony_desktop_3, sony_mobile],
   },
   {
-    id: '3',
+    id: '4',
     name: 'Strike Analytics',
     description:
       'A web-based platform for options traders to analyze market trends using strategy builders, screeners, and interactive charting tools.',
@@ -87,7 +99,7 @@ const project = [
     screenshots: [strike_home, strike_advance_decline],
   },
   {
-    id: '4',
+    id: '5',
     name: 'Spechtral',
     description: `An AI-powered platform designed to simplify indirect tax research by delivering contextual tax insights through a smart, user-friendly interface.`,
     associated: 'Ampcome',
@@ -99,7 +111,7 @@ const project = [
     screenshots: [spechtral_home],
   },
   {
-    id: '5',
+    id: '6',
     name: 'Crypto Lens',
     description: `Crypto Lens is a personal hobby project built to explore financial APIs and gain deeper insights into the cryptocurrency market. It provides a sleek and interactive dashboard where users can track market trends, analyze coins, compare performance, and visualize real-time-like data fetched from the CoinGecko API`,
     associated: 'Hobby Project',
@@ -124,7 +136,7 @@ const project = [
     ],
   },
   {
-    id: '6',
+    id: '7',
     name: 'H Property',
     description: `This hobby project is a real estate platform that allows users to browse properties available for buying or renting. It features messaging functionality for users to directly contact property owners and securely handles authentication using Google OAuth. Admins can manage property listings by adding, editing, or deleting them and monitor user interactions and property views via a dashboard. Additionally, users can save their favorite listings and update their profile details.`,
     associated: 'Udemy Certification',
@@ -152,7 +164,7 @@ const project = [
     ],
   },
   {
-    id: '7',
+    id: '8',
     name: 'H Shop',
     description: `Online shopping application which allows consumers to directly buy goods. Payments are integrated with one of the popular payment gateway STRIPE. Admins can add, edit or delete the product & monitor the orders from customers & monitor overall stats of sales in dashboard charts. Customers can monitor their order status & edit their profile details. App is deployed in render.com`,
     associated: 'Udemy Certification',
