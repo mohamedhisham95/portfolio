@@ -38,8 +38,6 @@ import h_shop_admin_dashboard from '@/assets/images/project/h-shop/admin-dashboa
 import h_shop_admin_product_list from '@/assets/images/project/h-shop/admin-product-list.jpg';
 import h_shop_admin_order_list from '@/assets/images/project/h-shop/admin-order-list.jpg';
 
-import spechtral_home from '@/assets/images/project/spechtral/home.png';
-
 import strike_home from '@/assets/images/project/strike/strike-home.png';
 import strike_advance_decline from '@/assets/images/project/strike/strike-advance-decline.png';
 
@@ -82,7 +80,6 @@ export {
   h_shop_admin_dashboard,
   h_shop_admin_product_list,
   h_shop_admin_order_list,
-  spechtral_home,
   strike_home,
   strike_advance_decline,
   crypto_lens_dashboard,

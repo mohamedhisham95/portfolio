@@ -1,15 +1,17 @@
-const project_category_list = [
+export type ProjectFilter = "all" | "flagship" | "experiment";
+
+const project_category_list: { label: string; value: ProjectFilter }[] = [
   {
     label: "All",
     value: "all",
   },
   {
-    label: "React",
-    value: "react",
+    label: "Flagship",
+    value: "flagship",
   },
   {
-    label: "Next JS",
-    value: "nextjs",
+    label: "Experiments",
+    value: "experiment",
   },
 ];
 

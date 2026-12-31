@@ -1,37 +1,33 @@
-// Icons
-import { User, CodeXml, Laptop, GraduationCap } from "lucide-react";
+export type NavItem = {
+  label: string;
+  href: string;
+  sectionId: string;
+};
 
-// Constants
-import {
-  HOME_URL,
-  EXPERIENCE_URL,
-  PROJECT_LIST_URL,
-  EDUCATION_URL,
-} from "@/constants/routes";
-
-export const menu = [
+export const menu: NavItem[] = [
   {
     label: "About",
-    link: HOME_URL,
-    base_link: "",
-    icon: User,
+    href: "/#about",
+    sectionId: "about",
   },
   {
     label: "Experience",
-    link: EXPERIENCE_URL,
-    base_link: "experience",
-    icon: CodeXml,
+    href: "/#experience",
+    sectionId: "experience",
   },
   {
-    label: "Project",
-    link: PROJECT_LIST_URL,
-    base_link: "project",
-    icon: Laptop,
+    label: "Skills",
+    href: "/#skills",
+    sectionId: "skills",
   },
   {
-    label: "Education",
-    link: EDUCATION_URL,
-    base_link: "education",
-    icon: GraduationCap,
+    label: "Projects",
+    href: "/#projects",
+    sectionId: "projects",
+  },
+  {
+    label: "Contact",
+    href: "/#contact",
+    sectionId: "contact",
   },
 ];

@@ -1,57 +1,24 @@
-import { Routes, Route, BrowserRouter as Router } from "react-router-dom";
-
-// Constants
+import { MotionConfig } from "framer-motion";
 import {
-  HOME_URL,
-  EXPERIENCE_URL,
-  PROJECT_LIST_URL,
-  PROJECT_DETAIL_URL,
-  EDUCATION_URL,
-} from "@/constants/routes";
+  BrowserRouter as Router,
+  Navigate,
+  Route,
+  Routes,
+} from "react-router-dom";
 
-// Pages
-import {
-  HomePage,
-  ExperiencePage,
-  ProjectListPage,
-  ProjectDetailPage,
-  EducationPage,
-} from "@/pages";
-
-const ROUTES = [
-  {
-    path: HOME_URL,
-    element: <HomePage />,
-  },
-  {
-    path: EXPERIENCE_URL,
-    element: <ExperiencePage />,
-  },
-  {
-    path: PROJECT_LIST_URL,
-    element: <ProjectListPage />,
-  },
-  {
-    path: PROJECT_DETAIL_URL,
-    element: <ProjectDetailPage />,
-  },
-  {
-    path: EDUCATION_URL,
-    element: <EducationPage />,
-  },
-];
+import { HOME_URL, PROJECT_DETAIL_URL } from "@/constants/routes";
+import { HomePage, ProjectDetailPage } from "@/pages";
 
 export function AppRoutes() {
   return (
-    <Router basename={"/portfolio/"}>
-      <Routes>
-        {/* 404 Page */}
-        {/* <Route path="*" element={<PageNotFound />} /> */}
-
-        {ROUTES.map((route, i) => (
-          <Route path={route.path} element={route.element} key={`route-${i}`} />
-        ))}
-      </Routes>
-    </Router>
+    <MotionConfig reducedMotion="user">
+      <Router basename={import.meta.env.BASE_URL}>
+        <Routes>
+          <Route path={HOME_URL} element={<HomePage />} />
+          <Route path={PROJECT_DETAIL_URL} element={<ProjectDetailPage />} />
+          <Route path="*" element={<Navigate to={HOME_URL} replace />} />
+        </Routes>
+      </Router>
+    </MotionConfig>
   );
 }

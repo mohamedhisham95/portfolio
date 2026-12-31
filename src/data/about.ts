@@ -6,22 +6,24 @@ import { resume } from '@/assets/files';
 
 const social = {
   linkedin: 'https://www.linkedin.com/in/hisham-hm/',
-  github: 'https://github.com/H-Mohamed-Hisham',
+  github: 'https://github.com/mohamedhisham95',
 };
 
 const about = {
   photo: hisham,
   name: 'MOHAMED HISHAM',
-  role: 'Software Developer',
+  role: 'Software Developer — Frontend & Full-Stack',
+  tagline: 'React · Next.js · TypeScript · Full-Stack (Frontend Focused)',
   resume: resume,
   social: social,
-  description: `Software Developer with 4+ years of experience building scalable and responsive web applications across domains such as crypto analytics, insurance, stock analytics, and AI-driven platforms. Skilled in React, Next.js, and TypeScript, with strong expertise in integrating and optimizing RESTful and AI-powered APIs. Passionate about writing clean, maintainable code and collaborating with global teams to deliver high-quality, user-focused solutions.`,
+  description:
+    'Frontend and Full-Stack Developer with 5+ years of experience building web applications for insurance, fintech, stock and crypto analytics, cloud portals, and AI-enabled tools. Focused on React, Next.js, and TypeScript—especially data-heavy dashboards, TradingView charts, Okta SSO login flows, and Stripe/Razorpay payments—with backend experience in GraphQL, Hasura, Nhost, PostgreSQL, and AI-assisted NestJS prototypes.',
 };
 
 const contact = {
   email: 'mohamedhishamhaja@gmail.com',
-  mobile: '+917708640182',
-  address: 'Bangalore, Karnataka',
+  mobile: '+91 77086 40182',
+  address: 'Bengaluru, India',
   social: social,
 };
 

@@ -1,47 +1,54 @@
 // Images
-import {
-  software_cubes,
-  // clover_design_group,
-  ampcome,
-} from '@/assets/images';
+import { software_cubes, ampcome } from '@/assets/images';
 
-const experience = [
+export type ExperienceItem = {
+  id: number;
+  organisation: string;
+  designation: {
+    role: string;
+    period: string;
+  };
+  location: string;
+  icon: string;
+  description: string;
+  highlights: string[];
+};
+
+const experience: ExperienceItem[] = [
   {
     id: 1,
     organisation: 'Ampcome',
     designation: {
       role: 'Software Developer',
-      period: 'October 2021 - Present',
+      period: 'Oct 2021 - Present',
     },
-
-    location: 'Bangalore, Karnataka, India',
+    location: 'Bengaluru, India',
     icon: ampcome,
     description:
-      'Developing scalable web applications using React.js, Next.js, Redux, TypeScript, and modern UI technologies while adhering to best practices. Proactively handled bug fixes, performance optimization, and responsive design. Integrated secure authentication using Okta and Google Auth, and implemented Stripe and Razorpay payment gateways for smooth transaction processing.',
+      'Building and maintaining web applications using React, Next.js, TypeScript, and Redux across insurance, crypto analytics, stock market analytics, cloud management, and AI-enabled tools.',
+    highlights: [
+      'Delivered key insurance modules including quotations, CRM workflows, claims processing, and master data management for Indian Ocean General Assurance (Mauritius).',
+      'Worked onsite in Mauritius for 6 months with client stakeholders to gather requirements, resolve issues, and support project delivery.',
+      'Integrated Okta SSO login along with Stripe and Razorpay payment gateways, partnering with backend teams to design APIs and business flows.',
+      'Built end-to-end, data-driven features backed by GraphQL, Hasura, Nhost, and PostgreSQL.',
+      'Improved page speed and rendering smoothness on data-heavy dashboards through lazy loading, refined state management, and rendering fixes.',
+    ],
   },
-  // {
-  //   id: 2,
-  //   organisation: "Clover Design Group",
-  //   designation: {
-  //     role: "PHP Developer",
-  //     period: "December 2019 - August 2021",
-  //   },
-
-  //   location: "Trichy, Tamil Nadu, India",
-  //   icon: clover_design_group,
-  // },
   {
     id: 2,
     organisation: 'Software Cubes',
     designation: {
-      role: 'Programmer (Junior .Net Developer) ',
-      period: 'January 2018 - May 2018',
+      role: 'Programmer (.NET Developer)',
+      period: 'Jan 2018 - May 2018',
     },
-
-    location: 'Chennai, Tamil Nadu, India',
+    location: 'Chennai, India',
     icon: software_cubes,
     description:
-      'Developed web applications using C#, ASP.NET, HTML, CSS and JavaScript gaining hands-on experience. Used SQL queries for efficient data retrieval.',
+      'Built responsive web applications using C#, ASP.NET, HTML, CSS, JavaScript, and SQL.',
+    highlights: [
+      'Developed responsive web pages using C#, ASP.NET, HTML, CSS, JavaScript, and SQL.',
+      'Wrote faster database queries and assisted with debugging and performance improvements.',
+    ],
   },
 ];
 

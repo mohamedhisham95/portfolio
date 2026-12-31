@@ -1,30 +1,37 @@
 import React, { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 
-// Components
 import { Header } from "@/components/header";
-import { Menu } from "@/components/menu";
+import { about } from "@/data/about";
 
 export function PageLayout({ children }: { children: React.ReactNode }) {
-  const location = useLocation();
+  const { pathname, hash } = useLocation();
+
   useEffect(() => {
-    window.scrollTo({
-      top: 0,
-      left: 0,
-      behavior: "smooth",
-    });
-  }, [location]);
+    if (hash) {
+      const id = hash.replace("#", "");
+      const el = document.getElementById(id);
+      if (el) {
+        // Delay slightly so route content finishes mounting before scrolling
+        requestAnimationFrame(() => {
+          el.scrollIntoView({ behavior: "smooth" });
+        });
+        return;
+      }
+    }
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }, [pathname, hash]);
 
   return (
-    <div className="w-full h-full font-ubuntu">
+    <div className="flex min-h-screen w-full flex-col font-ubuntu">
       <Header />
-      <main
-        // className="mt-10 p-3 h-[calc(100vh-160px)] overflow-y-auto"
-        className="mt-10 mb-20 p-3 h-full overflow-y-auto"
-      >
-        {children}
-      </main>
-      <Menu />
+      <main className="flex-1">{children}</main>
+      <footer className="border-t border-border/60 py-6">
+        <div className="container mx-auto max-w-6xl px-4 text-center text-sm text-muted-foreground sm:px-6">
+          © {new Date().getFullYear()} {about.name}. Built with React, Vite &amp;
+          Tailwind CSS.
+        </div>
+      </footer>
     </div>
   );
 }
